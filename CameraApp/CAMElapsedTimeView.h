@@ -1,7 +1,14 @@
 #import <UIKit/UIKit.h>
 
+@class CAMElapsedTimeView;
+
+@protocol CAMElapsedTimeViewDelegate <NSObject>
+- (void)elapasedTimeViewTextChanged:(CAMElapsedTimeView *)elapsedTimeView;
+@end
+
 NS_CLASS_AVAILABLE_IOS(7_0)
 @interface CAMElapsedTimeView : UIView
+@property (nonatomic, weak) id <CAMElapsedTimeViewDelegate> delegate;
 @property (readonly) UILabel *_timeLabel;
 @property (readonly) UIImageView *_recordingImageView;
 @property (readonly) NSTimer *_updateTimer;
