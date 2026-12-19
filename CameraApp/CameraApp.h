@@ -17,6 +17,7 @@
 #import "CAMCaptureModeWithOptions.h"
 #import "CAMCaptureMovieFileOutput.h"
 #import "CAMCaptureStillImageOutput.h"
+#import "CAMChromeConfigurator.h"
 #import "CAMClosedViewfinderController.h"
 #import "CAMDynamicShutterControl.h"
 #import "CAMEffectFilterManager.h"
