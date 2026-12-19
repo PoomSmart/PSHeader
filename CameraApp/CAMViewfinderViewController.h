@@ -68,7 +68,8 @@ NS_CLASS_AVAILABLE_IOS(9_0)
 - (NSInteger)_timerDuration;
 - (NSInteger)timerDuration;
 
-- (NSMutableArray <NSNumber *> *)modesForModeDial:(id)arg;
+- (NSMutableArray <NSNumber *> *)modesForModeDial:(id)arg NS_DEPRECATED_IOS(9_0, 27.0);
+- (NSArray <NSNumber *> *)currentCaptureModes API_AVAILABLE(ios(27.0));
 
 - (void)_captureStillImageWithCurrentSettings;
 - (void)_collapseExpandedButtonsAnimated:(BOOL)animated;
