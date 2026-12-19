@@ -4,5 +4,5 @@
 @interface CAMChromeConfigurator : NSObject
 @property (nonatomic, strong) CAMCaptureGraphConfiguration *captureGraphConfiguration;
 - (BOOL)isTorchSupported;
-- (void)setShowTorchInTopBarForAllStates:(BOOL)show;
+- (void)setVideoRecordingState:(NSInteger)state;
 @end
