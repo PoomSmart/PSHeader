@@ -10,6 +10,7 @@
 #import "CUCaptureController.h"
 #import "CAMCaptureGraphConfiguration.h"
 #import "CAMVideoConfigurationStatusIndicator.h"
+#import "CAMDynamicShutterControl.h"
 
 NS_CLASS_AVAILABLE_IOS(9_0)
 @interface CAMViewfinderViewController : UIViewController
@@ -41,6 +42,7 @@ NS_CLASS_AVAILABLE_IOS(9_0)
 @property (readonly, assign, nonatomic) CUShutterButton *_shutterButton;
 @property (readonly, assign, nonatomic) CUShutterButton *_stillDuringVideoButton;
 @property (readonly, assign, nonatomic) CAMElapsedTimeView *_elapsedTimeView;
+@property (readonly, nonatomic) CAMDynamicShutterControl *_dynamicShutterControl;
 
 - (BOOL)_isCapturingFromTimer;
 - (BOOL)_isCapturingTimelapse;
@@ -54,6 +56,9 @@ NS_CLASS_AVAILABLE_IOS(9_0)
 - (BOOL)_shouldHideTopBarForGraphConfiguration:(CAMCaptureGraphConfiguration *)configuration API_AVAILABLE(ios(10.0));
 - (BOOL)_shouldHideTopBarForMode:(NSInteger)mode device:(NSInteger)device NS_DEPRECATED_IOS(9_0, 9_3);
 - (BOOL)isEmulatingImagePicker;
+- (BOOL)_stillDuringVideoButtonPressed:(id)sender;
+- (BOOL)_stillDuringVideoButtonReleased:(id)sender;
+- (void)dynamicShutterControlDidPressLockButton:(id)control;
 - (BOOL)_isSpatialVideoInVideoModeActiveForMode:(NSInteger)mode devicePosition:(NSInteger)devicePosition; // iOS 16+ ?
 
 - (CAMCaptureGraphConfiguration *)_currentGraphConfiguration API_AVAILABLE(ios(10.0));
